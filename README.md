@@ -348,6 +348,7 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 *   Android UI design resources：给你提供丰富的设计资源，由谷歌UI和UX领域的专家提供。[官网](http://androiduiux.com/free-design-resources/)
 *   Pencil Project：一款开源的原型设计软件。[官网](http://pencil.evolus.vn/)
 *   Google Wear App：开源的Google穿戴应用，使用语音识别进行费用计算。[官网](https://github.com/mbcrump/FirstGoogleWearableApp)
+*   Annapurna：100% 離線優先食譜管理與每週飲食計畫應用程式，支援語音烹飪模式。[官网](https://github.com/ShashankS1011/Annapurna)
 *   How to Make Android Apps：Derek Banas提供的视频教程。[官网](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSPjWpLPFEfOCbezi6vATIh)
 *   android-blogs：Android博客列表。[官网](https://github.com/vbauer/android-blogs)
 
